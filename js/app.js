@@ -1,5 +1,6 @@
 function render(keep=false){
- const [page,anchor]=(location.hash.slice(1)||'home').split('/'),k=Number(page.split('-')[1]),productPage=page==='features'||/^feature-\d+$/.test(page),reading=page==='journal'||/^essay-\d+$/.test(page),report=page==='benchmarks'
+ const [page,anchor]=(location.hash.slice(1)||'home').split('/'),k=Number(page.split('-')[1]),productPage=page==='features'||/^feature-\d+$/.test(page),reading=page==='journal'||page==='essay'||/^essay-\d+$/.test(page),report=page==='benchmarks'
+ const article=page==='essay'?articles.find(item=>item.id===anchor):/^essay-\d+$/.test(page)?articles[k]:null
  const sys=['system','naming'].includes(page)
  const oldSection=keep?[...document.querySelectorAll('main section, .pricing, .hero, .pagehead')].filter(s=>s.getBoundingClientRect().top<110).at(-1):null
  const pos=oldSection?.getBoundingClientRect().top
@@ -7,9 +8,10 @@ function render(keep=false){
  const opened=keep?[...document.querySelectorAll('main details')].map(e=>e.open):[]
  dialog.close()
  document.documentElement.lang=en?'en':'ja'
- document.title=t('【非公式パロディ】','[Unofficial parody] ')+(productPage?(features[k]?.[1]||t('機能','Features')):reading?(essays[k]?t(jpEssays[k][0],essays[k][0]):t('読みもの','Journal')):report?t('ベンチマーク','Benchmarks'):page==='pricing'?t('料金プラン','Pricing'):sys?'Urania System Card':'Introducing '+model)+' | GOpenXAI∞'
+ document.title=t('【非公式パロディ】','[Unofficial parody] ')+(productPage?(features[k]?.[1]||t('機能','Features')):reading?(article?t(article.ja.title,article.en.title):t('読みもの','Journal')):report?t('ベンチマーク','Benchmarks'):page==='pricing'?t('料金プラン','Pricing'):sys?'Urania System Card':'Introducing '+model)+' | GOpenXAI∞'
  shell(productPage?'features':reading?'journal':sys?'system':page)
- $('main').innerHTML=productPage?product(k):reading?journalPage(k):report?research():page==='pricing'?pricing():sys?system():home()
+ $('main').innerHTML=productPage?product(k):reading?journalPage(article):report?research():page==='pricing'?pricing():sys?system():home()
+ if(article) loadEssay(article)
  if(keep){
  document.querySelectorAll('main details').forEach((e,i)=>e.open=opened[i]??e.open)
  let s=document.querySelectorAll('main section, .pricing, .hero, .pagehead')[index]

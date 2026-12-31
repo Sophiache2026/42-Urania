@@ -1,0 +1,24 @@
+.spectrum { --ink1:#164e94; --ink2:#7934ac; font-weight:650; color:var(--ink1) }
+.mandatory-viewing,.curiosity-gap-transformer { --ink1:#bc1640; --ink2:#ac4500 }
+.yin-yang-intelligence,.dual-feed-harmony-engine { --ink1:#b51969; --ink2:#702bb5 }
+.photon-accounting,.ultrafast-mode { --ink1:#00728f; --ink2:#2145c2 }
+.executive-router,.mixture-of-ceos,.empty,.unified-receipt { --ink1:#95420b; --ink2:#806000 }
+.deferred-ethics,.quantum-alignment,.final-draft { --ink1:#7338b1; --ink2:#192e69 }
+.peer-mirror,.recursive-sycophancy,.fair-share { --ink1:#00705f; --ink2:#006499 }
+.token-horizon,.conclusion-deferral { --ink1:#214bcc; --ink2:#ad196b; --via:#7033b4 }
+.sky .spectrum { --ink1:#8deafe; --ink2:#dcbdff }
+.sky .mandatory-viewing { --ink1:#ff8596; --ink2:#ffca74 }
+.sky .yin-yang-intelligence { --ink1:#ffa1d3; --ink2:#ccb2ff }
+.sky .mixture-of-ceos { --ink1:#ffa372; --ink2:#ffe696 }
+.sky .conclusion-deferral { --via:#ccb3ff; --ink2:#ffa7d4 }
+@supports (background-clip:text) or (-webkit-background-clip:text) {
+ @media screen and (forced-colors:none) {
+  .spectrum {
+   background-image:linear-gradient(108deg,var(--ink1),var(--via,var(--ink2)) 78%,var(--ink2));
+   background-clip:text; -webkit-background-clip:text; color:transparent;
+   -webkit-box-decoration-break:clone; box-decoration-break:clone
+  }
+ }
+}
+.pagehead h1 { overflow-wrap:anywhere }
+.plan li .spectrum { overflow-wrap:anywhere }

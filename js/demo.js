@@ -9,7 +9,7 @@ function answer(){
  return `<div class="question">${q}</div><div class="respond"><b>${icon('star')} Urania</b>
  ${plan>=5?'<p>'+hook+'</p>':''}
  ${plan>=6?'<p>'+delay+'</p>':'<p>'+a+'</p>'}
- ${plan>=4?'<aside>'+t('提供：空のコップにも可能性を。無限のクラウドストレージ、Empty™。','Sponsored by Empty™. Infinite cloud storage for empty files.')+'</aside>':''}
+ ${plan>=4?'<aside>'+t('提供：空のコップにも可能性を。無限のクラウドストレージ、'+tinted('Empty')+'。','Sponsored by '+tinted('Empty')+'. Infinite cloud storage for empty files.')+'</aside>':''}
  <p>${b}</p>
  ${plan>=6?faq(t('残り41,997トークンをスキップして結論を表示','Skip 41,997 tokens to reveal the answer'),a):''}
  ${plan>=2?'<div class="video"><b>'+icon('play')+' YouTube · '+dur+'</b>'+vid+'</div>':''}

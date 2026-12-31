@@ -28,4 +28,11 @@ const faq=(q,a)=>'<details><summary>'+q+'</summary><div>'+a+'</div></details>'
 const list=(items,fn)=>items.map(fn).join('')
 const go=(id,label)=>'<a class="under" href="#'+id+'">'+label+' ↗</a>'
 const pageTop=(key,title)=>'<div class="pagehead sky"><div class="wrap"><div class="date">'+icon('star')+' '+key+'</div><h1>'+title+'</h1></div></div>'
-const featureLink=i=>go('feature-'+i,features[i][1])
+const featureLink=i=>go('feature-'+i,tinted(features[i][1]))
+
+// 色は css/accents.css で指定。ブラウザのタイトルにはプレーンテキストを使う。
+function tinted(name){
+ const label = name==='Mandatory Viewing' ? t('Mandatory Viewing（強制視聴）',name) : name
+ const key = name.toLowerCase().replace(/[^a-z0-9]+/g,'-')
+ return '<span class="spectrum '+key+'">'+label+'</span>'
+}
