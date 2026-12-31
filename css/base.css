@@ -1,0 +1,44 @@
+:root { --ink:#101729; --muted:#546079; --line:#dce1eb; --blue:#3457ac; --night:#080e20; color:var(--ink); font-family:"Helvetica Neue",Arial,"Hiragino Sans","Noto Sans CJK JP",sans-serif; -webkit-font-smoothing:antialiased}
+
+* { box-sizing:border-box}
+body,h1,h2,h3,p,blockquote,figure { margin:0}
+body { background:white; font-size:1rem; line-height:1.75}
+a,button,select,summary { color:inherit; cursor:pointer; font:inherit; text-decoration:none; -webkit-tap-highlight-color:transparent}
+button,select { border:0; background:none; padding:0}
+a,button { transition:color .18s,background-color .18s,border-color .18s}
+button { line-height:1.4}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible { outline:3px solid #64aaff; outline-offset:4px}
+
+svg { width:1.2em; height:1.2em; vertical-align:middle; flex-shrink:0}
+img { display:block; max-width:100%}
+h1,h2,h3 { line-height:1.28; letter-spacing:-.032em; font-weight:600}
+h2 { font-size:clamp(1.7rem,3vw,2.55rem); text-wrap:pretty}
+h3 { font-size:1.38rem}
+p { color:#313e56; margin:1.2rem 0; text-wrap:pretty}
+.wrap { width:min(88%,1320px); margin:auto}
+
+header { background:var(--night); color:white; position:relative; z-index:3; border-bottom:1px solid #ffffff1c}
+
+.bar,.actions,nav,.buttons,.date,.charthead,.pre,.footbar,.footbar div,.bill>div,.stats,.selectors { display:flex; align-items:center}
+
+.bar,.charthead,.pre,.footbar,.bill>div { justify-content:space-between}
+
+.bar { height:78px; gap:24px}
+.brand img { width:184px; margin-left:-3px}
+nav,.actions { gap:clamp(20px,2.6vw,44px); font-size:.92rem}
+nav { color:#e0e6fa}
+nav a:hover,nav a[aria-current],.lang:hover { color:#9ee5ff}
+.actions { gap:24px}
+.lang { display:flex; align-items:center; gap:7px}
+.menu { display:none}
+.pill { font-size:.94rem; line-height:1.3; font-weight:500; display:inline-flex; justify-content:center; align-items:center; min-height:48px; border:1px solid transparent; border-radius:100px; padding:.85em 1.65em; white-space:nowrap}
+.dark { background:var(--ink); color:white}
+.dark:hover { background:#304674}
+.white,.bar .pill { color:var(--ink); background:#fff}
+.bar .pill { min-height:40px; padding:.7em 1.35em; font-size:.89rem}
+.white:hover,.bar .pill:hover { background:#cdeaff}
+.outline { border-color:#b5bece}
+.outline:hover { border-color:var(--ink); background:#f1f6fc}
+.sky .outline { border-color:#ffffff80}
+.sky .outline:hover { background:#ffffff15; border-color:white}
+.buttons { gap:14px; flex-wrap:wrap; margin-top:2em}

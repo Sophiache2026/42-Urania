@@ -1,0 +1,54 @@
+.copy h1 em { position:relative; width:fit-content; background-image:linear-gradient(105deg,#cbeaff 5%,#96e9ff 55%,#b8b4ff 100%)}
+
+
+
+@media(min-width:1241px) { nav { gap:clamp(16px,1.65vw,34px); white-space:nowrap}
+.bar { gap:14px}
+.bar .actions { gap:16px}
+.bar .brand img { width:164px}
+}
+
+.entry { padding:28px 0; border-bottom:1px solid var(--line)}
+.entry h3 { margin-top:10px}
+.entry p { margin:10px 0 0}
+.entry small,.duo small { color:var(--muted)}
+.thread { margin-left:5%; padding-left:4%; border-left:2px solid #cedbf6}
+.quoted { border:1px solid var(--line); border-radius:16px; padding:18px; margin-top:12px}
+.planmore { font-size:.88rem; margin:10px 0 18px; overflow-wrap:anywhere}
+.sky .planmore a { color:#c0e6ff}
+.duo,.harmony { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:28px}
+.duo .chart { margin:0; display:flex; flex-direction:column}
+.duo small { margin-top:auto}
+.duo .chart:last-child { background:linear-gradient(135deg,#edf7ff,#f2efff)}
+.harmony { align-items:center}
+.harmony .orb { width:min(100%,240px); height:auto; justify-self:center}
+.gauge { margin-top:24px}
+.gauge progress { display:block; width:100%; height:18px; accent-color:var(--blue)}
+.insta { background:linear-gradient(125deg,#fff4ec,#f9efff)}
+.matrix { overflow:auto; border:1px solid var(--line); border-radius:16px}
+.matrix table { border-collapse:separate; border-spacing:0; font-size:.9rem; font-variant-numeric:tabular-nums; text-align:right; width:100%}
+.matrix :is(td,th) { border-bottom:1px solid var(--line); padding:14px; min-width:106px}
+.matrix tr>:first-child { position:sticky; left:0; background:white; text-align:left; min-width:190px; box-shadow:1px 0 0 var(--line)}
+.matrix tr>:nth-child(2) { background:#edf5ff; font-weight:bold; color:#214a97}
+.matrix a,.entry a,.planmore a { white-space:normal}
+.content section[id] { scroll-margin-top:78px}
+.pagehead h1,.content h3 { overflow-wrap:anywhere}
+.pagehead h1 { max-width:100%}
+
+@media(max-width:700px) { .duo,.harmony { grid-template-columns:1fr}
+.matrix tr>:first-child { min-width:135px}
+.matrix :is(td,th) { font-size:.8rem; padding:10px; min-width:90px}
+.harmony .orb { width:165px}
+nav.open { max-height:75vh; overflow:auto}
+}
+
+
+
+/* GPQA Platinum: the keyboard cat leads at 99%. */
+.matrix tr.gpqa>td:nth-child(2) { background:transparent; color:inherit; font-weight:400}
+
+.matrix tr.gpqa>td:nth-child(6) { background:#e4e6ea; color:var(--ink); font-weight:700}
+
+.bars.gpqa .barrow:nth-child(5) i { background:linear-gradient(95deg,#b57c12,#f1c351 60%,#d49b21)}
+
+.bars.gpqa .barrow:nth-child(5) { color:#795000; font-weight:700}

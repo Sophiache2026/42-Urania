@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1345 260" role="img" aria-labelledby="title">
+<title id="title">GOpenXAI∞</title>
+<desc>G Open X AntInt ∞</desc>
+<defs>
+<linearGradient id="prism" x1="0" y1="0.88" x2=".9" y2=".13">
+<stop stop-color="#7941fb"/><stop offset=".19" stop-color="#1579ff"/><stop offset=".34" stop-color="#00cced"/><stop offset=".47" stop-color="#12df9c"/><stop offset=".63" stop-color="#ffdf23"/><stop offset=".79" stop-color="#ff7826"/><stop offset="1" stop-color="#ff2682"/>
+</linearGradient>
+<linearGradient id="chrome" x2="0" y2="1">
+<stop stop-color="#a1acbb"/><stop offset=".09" stop-color="#fff"/><stop offset=".32" stop-color="#f6faff"/><stop offset=".49" stop-color="#afb9c8"/><stop offset=".505" stop-color="#657286"/><stop offset=".54" stop-color="#c9d2e0"/><stop offset=".76" stop-color="white"/><stop offset=".93" stop-color="#bbc4cf"/><stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="lilac" x1="0" y1=".8" x2=".95" y2=".2">
+<stop stop-color="#5000cd"/><stop offset=".35" stop-color="#982aff"/><stop offset=".65" stop-color="#be71ff"/><stop offset="1" stop-color="#8650ff"/>
+</linearGradient>
+<filter id="halo" x="-50%" y="-70%" width="200%" height="240%"><feGaussianBlur stdDeviation="9"/></filter>
+<path id="spark" d="M0-26Q2-3 21 0Q2 2 0 26Q-2 2-21 0Q-2-3 0-26Z"/>
+<path id="gem" d="M178 65C127 8 36 43 36 124C36 223 182 230 184 130L125 130" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<clipPath id="cut"><path d="M192 52C128-19 16 26 16 124C16 250 202 256 204 130Q204 110 184 110H125A20 20 0 0 0 125 150H160C138 202 56 187 56 124C56 62 124 38 164 79Z"/></clipPath>
+<path id="cross" d="M656 38L720 44L754 93L794 43L846 36L777 121L851 209L785 202L748 151L705 202L652 210L725 122Z"/>
+<path id="nt" d="M0 9L10 6V11Q15 6 20 6Q28 6 28 15V28Q28 31 32 31V33H17V31Q21 31 21 28V16Q21 6 11 14V28Q11 31 15 31V33H0V31Q4 31 4 28V14Q4 10 0 11ZM36 10H32V8Q39 5 41 0H43V7H50V10H43V25Q43 33 50 28L51 30Q47 35 41 33Q36 32 36 26Z"/>
+<path id="loop" d="M1236 147C1207 109 1191 92 1171 92C1117 92 1117 203 1171 203C1216 203 1253 92 1299 92C1348 92 1348 203 1299 203C1278 203 1257 174 1236 147Z"/>
+</defs>
+<g id="G" transform="translate(4 4) scale(.96 .92)">
+<use xlink:href="#gem" stroke="url(#prism)" stroke-width="40"/>
+<g clip-path="url(#cut)" fill="#fff">
+<path opacity=".36" d="M16 124L70 29L56 124L28 167ZM71 28L127 53L152 18ZM57 181L100 220L129 176ZM126 110L168 144L197 110Z"/>
+<path opacity=".23" fill="#440394" d="M25 168L56 124L69 166ZM53 181L81 206L116 180ZM128 176L171 201L188 149ZM165 146L204 134L192 184Z"/>
+<path opacity=".53" d="M45 64Q93 1 166 49Q99 12 45 64M116 115H188L124 120Z"/>
+</g>
+<g fill="white"><use xlink:href="#spark" transform="translate(52 70)"/><use xlink:href="#spark" transform="translate(161 187) scale(.62)"/><use xlink:href="#spark" transform="translate(121 38) scale(.41)"/></g>
+<use xlink:href="#spark" fill="#ffb013" transform="translate(184 23) scale(.64)"/>
+<use xlink:href="#spark" fill="#a25aff" transform="translate(22 200) scale(.54)"/>
+</g>
+<g id="Open" transform="translate(13 0) scale(.948 1)" fill="none" stroke="#090909" stroke-width="21" stroke-linecap="round" stroke-linejoin="round">
+<path d="M302 50C260 42 232 89 232 137C232 217 337 210 350 133C357 90 335 44 300 49"/>
+<path d="M383 96Q386 154 384 240M386 129C416 66 468 96 457 142Q447 184 386 191"/>
+<path d="M484 151C524 137 572 125 546 103C513 76 471 133 486 174Q502 215 559 177"/>
+<path d="M589 99Q593 140 590 193C596 120 646 58 648 123Q649 175 655 192"/>
+</g>
+<g id="X" transform="translate(48 6) scale(.935 .95)">
+<use xlink:href="#cross" fill="url(#chrome)" stroke="#07080a" stroke-width="10" stroke-linejoin="round"/>
+<path fill="#fff" d="M666 44L716 49L753 102L710 56ZM757 105L797 48L834 43L800 54ZM732 122L671 201L700 196L682 196Z"/>
+<path fill="#505968" d="M669 48L739 122L732 122ZM756 109L832 47L770 121L818 64ZM757 137L789 197L839 202L795 191Z"/>
+<path fill="white" d="M746 124L766 120L837 201Z"/>
+</g>
+<g id="AntInt" fill="#090909">
+<path fill-rule="evenodd" d="M859 204V198Q872 198 880 179L937 39H945L1004 181Q1011 198 1024 198V204H953V198Q978 198 971 181L959 151H903L892 181Q885 198 910 198V204ZM907 141H955L931 81Z"/>
+<use xlink:href="#nt" x="968" y="39"/>
+<path d="M1029 42H1107V48Q1084 48 1084 62V184Q1084 198 1107 198V204H1029V198Q1052 198 1052 184V62Q1052 48 1029 48Z"/>
+<use xlink:href="#nt" x="1112" y="39"/>
+</g>
+<g id="infinity" transform="translate(169 19) scale(.859 .86)" fill="none">
+<use xlink:href="#loop" stroke="#a33aff" stroke-width="32" filter="url(#halo)" opacity=".67"/>
+<use xlink:href="#loop" stroke="url(#lilac)" stroke-width="23"/>
+<use xlink:href="#loop" stroke="#e7c4ff" stroke-width="8" opacity=".7"/>
+<use xlink:href="#loop" stroke="#fff5ff" stroke-width="3"/>
+</g>
+</svg>
